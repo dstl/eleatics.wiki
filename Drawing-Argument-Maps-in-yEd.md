@@ -2,4 +2,7 @@ The [yEd graph editor](https://www.yworks.com/products/yed) is a general purpose
 
 The object is to translate boxes and arrows in the argument map to AIF nodes and their linkages. This is relatively straightforward in the case of the [OVA-style argument maps](http://ova.arg-tech.org/), where diagrammatic nodes specifically depict AIF nodes. GraphML documents the nodes and edges of a graph and their properties. yEd allows _data properties_ to be defined on nodes and edges in a graph; and these are stored in the GraphML along with various properties relating to visualization and layout.
 
-It would be possible to achieve the desired effect with an XS Lstylesheet that just uses stylistic elements (shape, colour, etc.) of the argument map to create AIF. However, this would restrict the utility of the transformation to using yEd as the argument map editor, and then only allow a single style of argument map within yEd. Instead, the following custom data properties on graph nodes are defined:
+It would be possible to achieve the desired effect with an XSL stylesheet that just uses stylistic elements (shape, colour, etc.) of the argument map to create AIF. However, this would restrict the utility of the transformation to using yEd as the argument map editor, and then only allow a single style of argument map within yEd. Instead, the following custom data properties on graph nodes are defined:
+
+![yEd custom properties](images/yed_properties.png)
+[[images/yed_properties.png]]
