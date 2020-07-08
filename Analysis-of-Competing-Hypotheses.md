@@ -1,0 +1,1 @@
+[Heur's ACH example](https://dstl.github.io/eleatics/argumentation/examples/ach/heur.xhtml)
