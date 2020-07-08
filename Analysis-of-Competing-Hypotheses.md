@@ -9,8 +9,10 @@ The example is [XHTML+RDFa](https://en.wikipedia.org/wiki/XHTML%2BRDFa), where [
 There is a choice to be made about which RDF vocabularies to use in the RDFa markup. Ultimately, we're aiming at generating [Argument Interchange Format (AIF)](http://www.argumentinterchange.org/) and applying [argumentation](https://en.wikipedia.org/wiki/Argumentation_theory) - but we don't have to get there in one go. Instead, we might want to consider:
 
 1. Argumentation isn't the only game in town. Let's not shut the door on other engines for ACH by making this too argumentation specific.
-1. The ACH method encourages group discussion, and it encourages discussion of evidence and hypotheses when assigning them to the matrix, and it says all evidence and assumptions should be recorded. This suggests an "information list" is the central data structure around which the method revolves.
-1. The semantic markup should be kept simple enough that the web page can be fairly easily hand-edited.
+2. The ACH method encourages group discussion, and it encourages discussion of evidence and hypotheses when assigning them to the matrix, and it says all evidence and assumptions should be recorded. This suggests an "information list" is the central data structure around which the method revolves.
+3. The semantic markup should be kept simple enough that the web page can be fairly easily hand-edited by someone who is not an expert in RDFa.
+
+We could annotate hypothesis and evidence as AIF I-nodes, but with points 1 and 2 in mind, we've gone for [SKOS](https://www.w3.org/TR/skos-primer/) as the RDF vocabulary. It would be possible (but by no means straightforward) to annotate each cell in the matrix table as an AIF S-node, but this makes the web page source a bit too complicated (point 3). Instead, consistency or inconsistency between evidence and hypothesis is implicit in the structure of the HTML table, and can be made explicit (as AIF S-nodes) by an XSL transform of the XHTML.
 
 ## Making an argument map ##
 
