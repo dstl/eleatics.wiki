@@ -28,7 +28,9 @@ The XSL stylesheet that does this is **[ach-to-aif.xsl](/argumentation/xsl/ach-t
  
 ## The ACH method ##
 
-work in progress...
+Manipulating the matrix is just steps 3 and 4 of an 8 step process - and an iterative process at that. Argumentation can be used in selecting the evidence and hypothesis that form the matrix, with a larger argument map recording the information that didn't make the cut. It can also help in refining the matrix. For example, it's clear that **E1** is not diagnostic because it doesn't attack any hypothesis. An argument stating this can be added to the argument map so that **E1** becomes inadmissible. Logically, this has the same effect as simply deleting it, but doing it this way means that there is a record of **E1** being considered and rejected.
+
+Evaluating the argument map for Heur's example gives four extensions: with one, both or neither of **H1** and **H3** being acceptable, and **H2** always acceptable. There's a point to consider about whether "competing" means the hypotheses should contradict each other, so that only one is acceptable in any given extension. This might be something you want to do if a machine agent is using ACH to make a decision. However, for the human analyst, Heur says "the matrix should not dictate the conclusion to you". The ACH method seems to be about using evidence to  assess the "competing" hypotheses in parallel, but essentially independently. It's an open question as to whether explicit competition between hypotheses, coded as logical arguments, adds any value.
 
 ## Notes ##
 
