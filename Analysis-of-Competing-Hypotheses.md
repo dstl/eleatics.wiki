@@ -36,4 +36,4 @@ A preferred extension in which a hypothesis is acceptable will also contain the 
 
 ## Notes ##
 
-work in progress...
+* A plus or minus in a matrix cell translates simply to defeasible support or contradiction (and the double minus is just treated as a minus). Is this good enough? Heur offers a few alternatives for how the relationship between evidence and hypothesis might be recorded in the matrix. The suggestion here is that a simple translation to arguments is good enough to generate the argument map, and that any extra information recorded in the ACH matrix cell can be used in sensitivity analysis and in drawing conclusions.
