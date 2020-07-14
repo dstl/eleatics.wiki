@@ -32,6 +32,8 @@ Manipulating the matrix is just steps 3 and 4 of an 8 step process - and an iter
 
 Evaluating the argument map for Heur's example gives four extensions: with one, both or neither of **H1** and **H3** being acceptable, and **H2** always acceptable. There's a point to consider about whether "competing" means the hypotheses should contradict each other, so that only one is acceptable in any given extension. This might be something you want to do if a machine agent is using ACH to make a decision. However, for the human analyst, Heur says "the matrix should not dictate the conclusion to you". The ACH method seems to be about using evidence to  assess the "competing" hypotheses in parallel, but essentially independently. It's an open question as to whether explicit competition between hypotheses, coded as logical arguments, adds any value.
 
+A preferred extension in which a hypothesis is acceptable will also contain the evidence that supports that hypothesis. This is useful for sensitivity analysis. Arguments can be added that challenge key items of evidence and the argument map re-evaluated. How conclusions stand up to this sort of criticism will say something about how certain those conclusions are. Such critical questions are also a way of considering the possibility for deception, and identifying milestones for future observations.  
+
 ## Notes ##
 
 work in progress...
