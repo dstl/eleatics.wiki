@@ -1,6 +1,8 @@
-The idea here is to apply the [ACH method](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/art11.html) in a way that is amenable to both humans and machines: making an analysis readable to both with [semantic markup of HTML](https://en.wikipedia.org/wiki/Semantic_HTML); and using [argumentation](https://en.wikipedia.org/wiki/Argumentation_theory) so that both can engage in the process. 
+The idea here is to apply the [ACH method](https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses) <sup>[1]</sup> in a way that is amenable to both humans and machines: making an analysis readable to both with [semantic markup of HTML](https://en.wikipedia.org/wiki/Semantic_HTML); and using [argumentation](https://en.wikipedia.org/wiki/Argumentation_theory) so that both can engage in the process. 
 
-Consider this **[worked example](https://dstl.github.io/eleatics/argumentation/examples/ach/heur.xhtml)**...
+1.  Heuer, Richards J., Jr, "Chapter 8: Analysis of Competing Hypotheses", [_Psychology of Intelligence Analysis_](https://www.hsdl.org/?abstract&did=2899), Homeland Security Digital Library.
+
+Consider Heur's **[worked example](https://dstl.github.io/eleatics/argumentation/examples/ach/heur.xhtml)**...
 
 ## Semantic markup ##
 
