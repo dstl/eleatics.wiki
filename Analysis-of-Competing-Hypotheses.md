@@ -25,8 +25,6 @@ The XSL stylesheet that does this is **[ach-to-aif.xsl](/argumentation/xsl/ach-t
 1. Make an **I-node** for each SKOS **Concept** in the web page. The _definition_ of the Concept becomes the _claimText_ of the I-node.
 
 1. Make an **S-node** for each cell in the ACH matrix. The _premise_ is the evidence marked up in the **th** element for the **tr** element containing the **td** element (matrix cell), and the _conclusion_ is the hypothesis marked up in **th** element for the relevant column. The HTML _@scope="col"_ attribute is used to label the **th** elements that are the hypotheses, and the offset of the matrix cell **td** element within a row is used to index the relevant hypothesis from a list of these column headers. The S-node created will be an **RA-node** if the evidence is consistent with the hypothesis, and a **CA-node** if it is inconsistent. Consistency or inconsistency is indicated by the class attribute on the **td** element that is the matrix cell (_@class="plus"_ and _@class="minus"_ respectively).
-
-1. Set a property on each each _evidence_ I-node to indicate that this is an ordinary premise in a knowledge base. (This isn't standard AIF, but you need this information if you're going to evaluate the argument in a framework like [ASPIC+](https://nms.kcl.ac.uk/sanjay.modgil/ASPICtutorial.pdf). This tactic needs reconsidering in due course.)
  
 ## The ACH method ##
 
