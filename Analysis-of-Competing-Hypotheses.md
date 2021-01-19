@@ -20,7 +20,7 @@ We could annotate hypothesis and evidence as AIF I-nodes, but with points 1 and 
 
 ## Making an argument map ##
 
-The XSL stylesheet that does this is **[ach-to-aif.xsl](/argumentation/xsl/ach-to-aif.xsl)**. It does the following:
+The XSL stylesheet that does this is **[ach-to-aif.xsl](/dstl/eleatics/blob/master/argumentation/xsl/ach-to-aif.xsl)**. It does the following:
 
 1. Make an **I-node** for each SKOS **Concept** in the web page. The _definition_ of the Concept becomes the _claimText_ of the I-node.
 
