@@ -8,3 +8,11 @@ A wider interpretation of "stereotypical patterns" might also include characteri
 **[schemes.xhtml](https://dstl.github.io/eleatics/argumentation/schemes.xhtml)** is a working document describing the presumptive schemes that we'll use within **eleatics**. It is marked up with [RDFa](RDFa) that will generate the corresponding AIF.
 
 ### Applying presumptive schemes
+
+In an AIF argument map, we may label any *S-node* as an example of a presumptive scheme by also typing it as some subclass of *aif:Presumptive_Inference*. We may label some, all or none of the inferences in this way.
+
+For the purpose of critical analysis, we may consider any claim in an argument map as the conclusion of some presumptive scheme, thereby bringing into play any critical questions associated with that scheme.
+This makes particular sense when critiquing the claims in an argument map that are premises only, and therefore not justified as the conclusions of some inference step in the argument map. We'll call such premises *evidence*.
+
+The evidence in an argument can be characterized by argumentation scheme. For example, one claim might be an *Expert Opinion*, and another an *Established Rule*. As the evidential claim is not a conclusion, there is no S-node on which to hang the argumentation scheme type as a label. We can get round this by considering the argumentation scheme URI as an RDF container, and then associating an evidential claim with a scheme by making its *I-node* a member of the relevant container. The [Fortitude South](https://dstl.github.io/eleatics/argumentation/fortitude/) example demonstrates [assigning evidence to schemes](https://dstl.github.io/eleatics/argumentation/fortitude/schemes.xhtml) in this way.
+
