@@ -18,15 +18,13 @@ The evidence in an argument can be characterized by argumentation scheme. For ex
 
 ### Applying presumptive schemes
 
-There is value to be had in just considering the labelling of an argument map by presumptive scheme. See, for example, the [subjective evaluation](https://dstl.github.io/eleatics/argumentation/coronavirus/uncertainty#subjectively-) of one of the hypotheses in the [Origins of the SARS-CoV-2 virus](https://dstl.github.io/eleatics/argumentation/coronavirus/index.html) example.
-
-For the purposes of critical analysis we need to go further and construct a *meta-argument* around each instance of a presumptive scheme. The points to consider are:
+There is value to be had in just considering the labelling of an argument map by presumptive scheme. For the purposes of critical analysis we need to go further and construct a *meta-argument* around each instance of a presumptive scheme. The points to consider are:
 
 * The meta-argument is a critique. It might be for the purposes of eliciting information, or it might represent some quality or regulatory barrier that an argument is expected to clear.
 * Criticism of an argument implies at least two agents. Eliciting information implies a dialogue. The agents may be human or machine.
 * Any critique of an argument must add rather than subtract value. Its benefits must outweigh its costs, and its costs are measured in how difficult and time consuming it is for all concerned to engage in the process.
 
-We base meta-arguments on the [Toulmin argument layout](https://dstl.github.io/eleatics/argumentation/toulmin/). This provides a generic and easily understood description of a presumptive argument. We make an [XHTML+RDFa template](https://dstl.github.io/eleatics/argumentation/toulmin/toulmin.xhtml) from the Toulmin pattern. From this we can generate a more specialized template for each presumptive scheme. See example templates for [*Argument from Evidence to Hypothesis*](https://dstl.github.io/eleatics/argumentation/schemes/E2H.xhtml) and [*Argument from Established Rule*](https://dstl.github.io/eleatics/argumentation/schemes/RULE.xhtml). Given the scheme templates, we can create individual meta-arguments as desired. See the examples for [evolutionary distance of pangolin virus](https://dstl.github.io/eleatics/argumentation/coronavirus/meta/pangolin.xhtml) and [high quality biosafety](https://dstl.github.io/eleatics/argumentation/coronavirus/meta/biosafety.xhtml).
+We base meta-arguments on the [Toulmin argument layout](https://dstl.github.io/eleatics/argumentation/toulmin/). This provides a generic and easily understood description of a presumptive argument. We make an [XHTML+RDFa template](https://dstl.github.io/eleatics/argumentation/toulmin/toulmin.xhtml) from the Toulmin pattern. From this we can generate a more specialized template for each presumptive scheme. See example templates for [*Argument from Evidence to Hypothesis*](https://dstl.github.io/eleatics/argumentation/schemes/E2H.xhtml) and [*Argument from Established Rule*](https://dstl.github.io/eleatics/argumentation/schemes/RULE.xhtml). Given the scheme templates, we can create individual meta-arguments as desired.
 
 ### Context
 
