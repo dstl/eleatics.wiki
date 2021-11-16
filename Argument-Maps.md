@@ -6,3 +6,8 @@ Argument Maps created in an editor that supports GraphML can be transformed to A
 3. It’s possible to go the other way, and generate GraphML from AIF. Generating a graph with no visualization or layout is simple, but manual effort is needed to style and layout the argument map once the GraphML is imported into yEd. There are likely to be options within yEd and associated tools to make this easy, but these have not yet been investigated.
 4. This is strictly a proof-of-concept exercise and does not imply that yEd should be used a tool for argumentation. It does imply, however, that GraphML can be used as format for documenting and exchanging example arguments between researchers; and for authorities to communicate argumentation requirements to suppliers. Further, this approach (or something like it) is required to effectively and unambiguously define and disseminate argument schemes between parties.
 5. Currently, this is an informal proof-of-concept. Suggestions for enhancement or modification are welcome.
+
+## AIF to GraphML
+As per note 3 above - work in progress...
+
+
