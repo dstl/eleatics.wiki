@@ -20,4 +20,4 @@ A first pass example is [hypotheses.graphml](https://github.com/dstl/eleatics/bl
 
 4. **Layout** - As desired.
 
-More generically, there is now an [aif-to-graphml]() transform in the master branch.
+More generically, there is now an [aif-to-graphml](https://github.com/dstl/eleatics/blob/master/argumentation/xsl/aif-to-graphml.xsl) transform in the master branch. This works with AIF exported from ARGA (but could do with more testing - and also trying AIF from other sources). The graph it generates needs to be styled and laid out exactly as in steps 2 to 4 above.
