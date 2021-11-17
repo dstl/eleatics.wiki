@@ -12,10 +12,12 @@ As per note 3 above - work in progress...
 
 A first pass example is [hypotheses.graphml](https://github.com/dstl/eleatics/blob/serapis/argumentation/coronavirus/arga/hypotheses.graphml), generated from the [Hypotheses](https://arga.dev.committed.live/d/61925fd886c2514f6a4d1dbc/e5c50892-eaf3-4acf-b2bb-08feb8eb1f01) document in ARGA. The steps are as follows:
 
-1 **Make GraphML**. I've converted the document JSON to XML and XSL transformed the result to GraphML. It's a relatively simple transform, and this first pass is just to get the presentation right (URI's on node edges still to do).
+1. **Make GraphML**. I've converted the document JSON to XML and XSL transformed the result to GraphML. It's a relatively simple transform, and this first pass is just to get the presentation right (URI's on node edges still to do).
 
 2. **Map properties in yEd** - Loading the GraphML into yEd gives a graph where all nodes are the default yellow diamond, and they're piled on top of each other and unlabeled. To get an argument map we need to map data properties (claim text and AIF node type) to visual attributes on nodes. See [AIF.cnfx](https://github.com/dstl/eleatics/blob/gh-pages/argumentation/graphml/AIF.cnfx) for a saved properties mapper configuration. In yEd, select *Edit/Properties Mapper ...* from the main menu; then under *Configurations*, find the button that *Imports additional configurations*. Load, then select, the AIF configuration. This gives the icons a suitable colour and shape, and the labels appear. The next steps configure the layout.
 
 3. **Edit label properties** - To get the node labels inside the boxes, select all of them in the diagram, then right-click and select *Properties...*; select the *Label* tab, then set *Configuration* to "Cropping" and *Size* to "Fit Node Width".
 
 4. **Layout** - As desired.
+
+More generically, there is now an [aif-to-graphml]() transform in the master branch.
