@@ -26,6 +26,10 @@ There is value to be had in just considering the labelling of an argument map by
 
 We base meta-arguments on the [Toulmin argument layout](https://dstl.github.io/eleatics/argumentation/toulmin/). This provides a generic and easily understood description of a presumptive argument. We make an [XHTML+RDFa template](https://dstl.github.io/eleatics/argumentation/toulmin/toulmin.xhtml) from the Toulmin pattern. From this we can generate a more specialized template for each presumptive scheme. See example templates for [*Argument from Evidence to Hypothesis*](https://dstl.github.io/eleatics/argumentation/schemes/E2H.xhtml) and [*Argument from Established Rule*](https://dstl.github.io/eleatics/argumentation/schemes/RULE.xhtml). Given the scheme templates, we can create individual meta-arguments as desired.
 
+We can either extract arguments from an argument map into a Toulmin pattern meta-argument or we can insert a meta-argument into the argument map. Either way, we need to relate elements of the Toulmin pattern with the relevant elements of the argument map:
+
+![toulmin templates](https://dstl.github.io/eleatics/argumentation/schemes/toulmin-component.svg) 
+
 ### Context
 
 We assume that a meta-argument is evaluated in the context of an explicit *S-node*, or in the context of an evidence *I-node*. The corresponding AIF nodes in the Toulmin pattern have the URI's **toulmin:infers** for the S-node and **toulmin:claim** for the *I-node*. In the *S-node* case, an AIF *S-node* can only have one conclusion, so matching **toulmin:infers** to the *S-node* automatically matches **toulmin:claim** to that conclusion. In the evidence *I-node* case, **toulmin:claim** is matched to the *I-node* and is the only linkage needed.
