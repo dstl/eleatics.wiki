@@ -10,7 +10,7 @@ Argument Maps created in an editor that supports GraphML can be transformed to A
 ## AIF to GraphML
 As per note 3 above - work in progress...
 
-A first pass example is [hypotheses.graphml](https://github.com/dstl/eleatics/blob/serapis/argumentation/coronavirus/arga/hypotheses.graphml), generated from the [Hypotheses](https://arga.dev.committed.live/d/61925fd886c2514f6a4d1dbc/e5c50892-eaf3-4acf-b2bb-08feb8eb1f01) document in ARGA. The steps are as follows:
+The steps are as follows:
 
 1. **Make GraphML**. I've converted the document JSON to XML and XSL transformed the result to GraphML. It's a relatively simple transform, and this first pass is just to get the presentation right (URI's on node edges still to do).
 
