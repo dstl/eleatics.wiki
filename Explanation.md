@@ -4,4 +4,5 @@
 
 ## External links
 
+* [Argumentation and explainable artificial intelligence: a survey](https://doi.org/10.1017/S0269888921000011)
 * [Deep Argumentative Explanations](https://doi.org/10.48550/arXiv.2012.05766)
